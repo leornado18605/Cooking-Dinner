@@ -1,0 +1,72 @@
+# =========================
+# Unity
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Asset meta data should only be ignored when the corresponding asset is also ignored
+!/[Aa]ssets/**/*.meta
+
+# Auto generated / cache
+[Dd]erivedDataCache/
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+
+# Unity Crash/Diagnostic
+sysinfo.txt
+
+# Addressables / StreamingAssets cache (keep your actual assets, ignore cache)
+[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.hash*
+[Aa]ssets/[Ss]treamingAssets/[Aa]ddressables/*/*.bin*
+[Aa]ssets/[Ss]treamingAssets/[Aa]ddressables/*/*.hash*
+
+# IL2CPP builds
+il2cpp_cache/
+
+# =========================
+# Visual Studio / Rider / JetBrains
+# =========================
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider/JetBrains
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# Packages (Unity Package Manager)
+# Keep manifest + lock, ignore cache
+# =========================
+Packages/packages-lock.json.meta
